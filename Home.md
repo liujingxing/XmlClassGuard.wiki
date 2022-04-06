@@ -4,7 +4,7 @@
 
  ### 2022-04-05
 
-- 新增`findConstraintReferencedIds`任务，该任务需要配置`AabResGuard`插件使用，可将约束布局`constraint_referenced_ids`属性的值，自动添加进`AabResGuard`的白名单中
+- 新增`findConstraintReferencedIds`任务，该任务需要配合`AabResGuard`插件使用，可将约束布局`constraint_referenced_ids`属性的值，自动添加进`AabResGuard`的白名单中
 
 - 兼容 `gradle 7.0` 以下版本
 
