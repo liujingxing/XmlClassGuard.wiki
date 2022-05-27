@@ -1,5 +1,11 @@
 # 更新日志
 
+ ## **v1.0.3**
+
+ ### 2022-05-27
+
+- 内部不直接依赖`aabresgurad`，`findConstraintReferencedIds`属性设置为true后，需要你手动依赖`aabresgurad`
+
  ## **v1.0.2**
 
  ### 2022-05-25
