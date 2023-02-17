@@ -1,5 +1,17 @@
 # 更新日志
 
+ ## **v1.1.3-beta1**
+
+ ### 2023-02-17
+
+- 修复[PR](https://github.com/liujingxing/XmlClassGuard/pull/25)提到的几个问题
+
+- 兼容`AGP 4.2.0`以下版本`BaseExtension.getNamespace()`方法找不到问题 [#28](https://github.com/liujingxing/XmlClassGuard/issues/28)
+
+
+
+
+
  ## **v1.1.2**
 
  ### 2022-11-14
