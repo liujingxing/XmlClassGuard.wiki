@@ -8,6 +8,23 @@
 
 - 修改：删除`findConstraintReferencedIds`属性，使用`findAabConstraintReferencedIds`属性替代，为true时，将会查找`constraint_referenced_ids`属性的值，添加到`AabResGuard`的白名单中，`AabResGuard`打包时自动执行
 
+两个属性如下
+```gradle
+xmlClassGuard {
+    /*
+     * 是否查找约束布局的constraint_referenced_ids属性的值，并添加到AabResGuard的白名单中，
+     * 是的话，要求你在XmlClassGuard前依赖AndResGuard插件，默认false
+     */
+    findAabConstraintReferencedIds = false
+
+    /*
+     * 是否查找约束布局的constraint_referenced_ids属性的值，并添加到AndResGuard的白名单中，
+     * 是的话，要求你在XmlClassGuard前依赖AabResGuard插件，默认false
+     */
+    findAndConstraintReferencedIds = false
+}
+```
+
 
 
  ## **v1.1.3-beta1**
