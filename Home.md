@@ -1,5 +1,15 @@
 # 更新日志
 
+ ## **v1.1.3-beta2**
+
+ ### 2023-03-02
+
+- 新增`findAndConstraintReferencedIds`熟悉，为true时，将会查找`constraint_referenced_ids`属性的值，添加到`AndResGuard`的白名单中，`AndResGuard`打包时自动执行
+
+- 修改：删除`findConstraintReferencedIds`属性，使用`findAabConstraintReferencedIds`属性替代，为true时，将会查找`constraint_referenced_ids`属性的值，添加到`AabResGuard`的白名单中，`AabResGuard`打包时自动执行
+
+
+
  ## **v1.1.3-beta1**
 
  ### 2023-02-17
@@ -7,9 +17,6 @@
 - 修复[PR](https://github.com/liujingxing/XmlClassGuard/pull/25)提到的几个问题
 
 - 兼容`AGP 4.2.0`以下版本`BaseExtension.getNamespace()`方法找不到问题 [#28](https://github.com/liujingxing/XmlClassGuard/issues/28)
-
-
-
 
 
  ## **v1.1.2**
