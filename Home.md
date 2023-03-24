@@ -1,5 +1,13 @@
 # 更新日志
 
+ ## **v1.1.3-beta3**
+
+ ### 2023-03-24
+
+- 兼容`sourceSets`下的`res.srcDirs`、`manifest.srcFile` 属性
+
+
+
  ## **v1.1.3-beta2**
 
  ### 2023-03-02
