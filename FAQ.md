@@ -1,6 +1,6 @@
-### 1、`findConstraintReferencedIds`、`moveDir`、`packageChange`及`xmlClassGuard`的作用域是哪些？
+### 1、`findAabConstraintReferencedIds`、`findAndConstraintReferencedIds `、`moveDir`、`packageChange`及`xmlClassGuard`的作用域是哪些？
 
-以上4个任务都会作用于整个项目，前提是**主module**得直接或间接依赖**子module**，与主module不相关的module，是不会有任何效果的
+以上5个任务都会作用于整个项目，前提是**主module**得直接或间接依赖**子module**，与主module不相关的module，是不会有任何效果的
 
 ### 2、能混淆`aar`、`jar`及任意第三方库吗？
 
