@@ -4,7 +4,7 @@
 
  ### 2023-06-05
 
-- 支持检索并混淆`res/xml`目录的xml文件
+- 支持检索并混淆`res/xml`目录下的xml文件
 
 - 所有任务适配`productFlavors`属性
 
