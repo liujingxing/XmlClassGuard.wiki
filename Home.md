@@ -1,5 +1,18 @@
 # 更新日志
 
+ ## **v1.2.1**
+
+ ### 2023-06-16
+
+- 修复一个类中有多个内部类时，并且都被`AndroidManifest.xml`所应用，执行xmlclassguard任务后，清单文件报错问题
+
+- 支持检索并混淆dataBinding中`variable/import`标签所引用的类
+
+- 项目如果依赖`androidx.navigation.safeargs`插件，支持将Fragment的混淆结果，同步到XxxDirections类的引用
+
+
+
+
  ## **v1.2.0**
 
  ### 2023-06-05
