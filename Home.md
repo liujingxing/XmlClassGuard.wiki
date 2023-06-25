@@ -1,5 +1,16 @@
 # 更新日志
 
+ ## **v1.2.2**
+
+ ### 2023-06-25
+
+- `xmlclassguard`任务兼容顶级类、方法及变量
+
+- `XmlClassGuard/PackageChange/moveDir`3大任务兼容`databinding`生成的BR类
+
+- 修复`databinding`环境下，xml文件中`import`节点下的类混淆后，类引用的地方没有同步更改问题 ([#18](https://github.com/liujingxing/XmlClassGuard/issues/18))
+
+
  ## **v1.2.1**
 
  ### 2023-06-16
