@@ -4,7 +4,7 @@
 
  ### 2023-06-25
 
-- `xmlclassguard`任务兼容顶级类、方法及变量
+- `xmlclassguard`任务兼容Kotlin顶级类、方法及变量
 
 - `XmlClassGuard/PackageChange/moveDir`3大任务兼容`databinding`生成的BR类
 
