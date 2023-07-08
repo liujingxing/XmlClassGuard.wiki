@@ -1,6 +1,17 @@
 # 更新日志
 
 
+ ## **v1.2.4**
+
+ ### 2023-07-08
+
+- `xmlClassGuard、packageChange`任务兼容`tools:context`、`app:layoutManager`属性省略包名的写法 [#47](https://github.com/liujingxing/XmlClassGuard/issues/47)
+
+- 修复当目标目录为原始目录的子目录时，任务执行`moveDir`后，目标目录不存在问题 [#45](https://github.com/liujingxing/XmlClassGuard/issues/45)
+
+
+
+
  ## **v1.2.3**
 
  ### 2023-06-28
