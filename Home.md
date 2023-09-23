@@ -1,6 +1,18 @@
 # 更新日志
 
 
+ ## **v1.2.5**
+
+ ### 2023-09-23
+
+- 修改：moveDir任务兼容aidl文件夹 [#54](https://github.com/liujingxing/XmlClassGuard/issues/54)
+
+- 修改：xmlClassGuard任务支持检索`android:name`、`app:layout_behavior`,并将其对应的值混淆
+
+- 修改：kotlin文件解析失败时，抛出具体异常
+
+
+
  ## **v1.2.4**
 
  ### 2023-07-08
