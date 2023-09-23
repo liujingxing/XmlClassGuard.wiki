@@ -7,7 +7,7 @@
 
 - 修改：moveDir任务兼容aidl文件夹 [#54](https://github.com/liujingxing/XmlClassGuard/issues/54)
 
-- 修改：xmlClassGuard任务支持检索`android:name`、`app:layout_behavior`,并将其对应的值混淆
+- 修改：xmlClassGuard任务支持检索`android:name`、`app:layout_behavior`,并将其对应的值混淆 [#53](https://github.com/liujingxing/XmlClassGuard/issues/53)
 
 - 修改：kotlin文件解析失败时，抛出具体异常
 
